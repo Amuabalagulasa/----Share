@@ -1,0 +1,113 @@
+{
+  "configuration": {
+    "fu_wu_di_zhi": "https://yewu.xinglan.me",
+    "zhi_lian_di_zhi": "https://api.xinglan.me",
+    "tu_pian_mo_xing": "gpt-image-2.5-sunburst",
+    "ming_ming_mo_xing": "gpt-5.6-luna",
+    "shen_he_mo_xing": "gpt-5.6-luna",
+    "fan_hui_ge_shi": "b64",
+    "mei_zhang_zhang_shu": 1,
+    "bing_fa_sheng_tu": 40,
+    "bing_fa_ming_ming": 20,
+    "bing_fa_shen_he": 20,
+    "ming_ming_yang_shi": "mo_ren",
+    "mo_ren_shu_chu_mu_lu": "",
+    "he_ge_mu_lu_ming": "合格",
+    "bu_he_ge_mu_lu_ming": "不合格",
+    "shen_he_shi_bai_mu_lu_ming": "审核失败",
+    "ming_ming_shu_chu_fang_shi": "fu_zhi",
+    "dai_li_mo_shi": "zhi_lian",
+    "dai_li_di_zhi": "",
+    "ming_ming_fan_xiang": "",
+    "shen_he_gui_ze": "",
+    "sheng_tu_chao_shi": 500,
+    "sheng_tu_chong_shi_ci": 10,
+    "sheng_tu_chong_shi_jian_ge": 60,
+    "sheng_tu_zui_hou_jian_ge": 600
+  },
+  "prompts": [
+    {
+      "id": "8",
+      "ming": "高变化程度裂变话术",
+      "jie_shao": "裂变专用，需上传提取图，图片变化较大，但增加了图片重构能力，请慎重使用。",
+      "you_bian_liang": false
+    },
+    {
+      "id": "7",
+      "ming": "GPT裂变专用",
+      "jie_shao": "GPT裂变话术，附带侵权检测，已提取图片可用。",
+      "you_bian_liang": false
+    },
+    {
+      "id": "6",
+      "ming": "抠图话术",
+      "jie_shao": "印花提取专用，上传提取图即可",
+      "you_bian_liang": false
+    },
+    {
+      "id": "5",
+      "ming": "免抠图话术",
+      "jie_shao": "直接上传提取原图即可（可自动删除部分侵权内容）",
+      "you_bian_liang": false
+    }
+  ],
+  "variantPrompt": {
+    "kai": 1,
+    "ming_cheng": "一生多专用",
+    "jie_shao": "同图不同话术，减少相似度",
+    "ids": [
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "tiao_shu": 4
+  },
+  "directionOptions": {
+    "lei_xing": [
+      "花卉",
+      "动物",
+      "几何",
+      "文字标语",
+      "卡通人物",
+      "食物",
+      "风景",
+      "传统纹样",
+      "节日主题",
+      "抽象纹理"
+    ],
+    "feng_ge": [
+      "写实",
+      "卡通可爱",
+      "极简线条",
+      "复古怀旧",
+      "国潮",
+      "水彩手绘",
+      "扎染渐变",
+      "3D立体",
+      "暗黑酷炫",
+      "日系小清新"
+    ],
+    "se_cai": [
+      "单色",
+      "双色撞色",
+      "高饱和多彩",
+      "柔和马卡龙",
+      "莫兰迪低饱和",
+      "黑金",
+      "渐变"
+    ],
+    "gou_tu": [
+      "满铺四方连续",
+      "定位印花",
+      "边框环绕",
+      "对称徽章",
+      "散点排布",
+      "条纹格纹"
+    ]
+  },
+  "namingDefaults": {
+    "ming_ming_fan_xiang": "刺绣、水滴、水珠、下雨，雨天，防水，防晒，防污，3D，儿童，不良，色情，恐怖，摄影，材质，灯，发光，闪闪发光，耶稣，诞生，门，Nativity,窗帘，针织，water proof，刺绣，亮片\nwater repellent\nwater resistant\nwater tightness\nanti-dirty\ndirt resistant\n灯类：lightlanterntube 、lantern、light、bulb\nAngel （天使 ）\nWings（翅膀）\nmap（地图）\nPsychedelic（迷幻）\nLuminescence（发光）\nglow（发光）\n3D\nStereo（立体）\ngeometry（几何）\nsharp（尖锐）\nfood（食品）\nliquor、alcohol、wine（酒）\nfluorescence（荧光)\nballoon(气球)\nlint(带绒)\nfold(褶皱)\nsequins(亮片)\ndiamond(钻石)\nPearl(珍珠)\nMarijuana(大麻)\ncowboy(牛仔)\nCotton(棉)\ncopper（铜）\niron（铁）\nchildernkids（儿童）\nbaby（宝宝）\nFirearms（枪支）\nWar（战争）\nPsychedelic mushroom（迷幻蘑菇）\nLace（蕾丝）\nSatin（绸缎）\nBattery（带电）\nCanvas（帆布）\nenvironmental protection（环保）\nDisney（迪斯尼）\ndouble layer（双层）\ndouble layer（多层）\nAnimation（动漫）\nTobacco（烟草）\ntin（锡）\nPoster（海报）\nClock\nWooden\nGamer\nbrick\nwall\nchild\ngirl\nBoy\nbaby\nWomen\nMen\ncartoon\nShower\nCurtain\n Girl\n Boy\n BABY\n Neonate\n Polyester\n Fiber\nTranslucence waterproof Kids Luminous Sparkle Balloon 3D Children Decorate Pinion canvas Tapestry illustration Synthwave temp",
+    "shen_he_gui_ze": "1. 商品信息存在侵犯他人宗教信仰自由、歧视不同宗教信仰者等情况\n2. 图案涉及医疗器械类商品\n3. 商品信息存在针对LGBT社群，具有轻微冒犯性信息的问题\n4. 色情内容\n5. 涉及文化差异及/或敏感内容\n6. 冒充或暗示与国际红十字会等组织相关\n7. 涉嫌商标侵权\n8. 设计知名IP形象、知名人物\n9. 待定\n10. 出现了写实窗帘样式的图片\n11. 出现了单词'name''text'\n12. 恐怖主义，极端主义图案或者标志\n13. 涉及军队、军事图案,类似标靶的图案\n14. 图案上有写实的商品，容易引起消费者误解（我们是印花图，如果印了写实的产品就是违规）\n15. 以上需要绝对严格审查，宁愿错杀，也不要放过，没审查出来的后果很严重"
+  }
+}

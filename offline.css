@@ -1,0 +1,9 @@
+#offline-indicator { position: fixed; z-index: 1000; right: 16px; bottom: 10px; border-radius: 5px; padding: 5px 10px; background: #162131; color: #c8d8ee; font: 12px system-ui; pointer-events: none; }
+.offline-data-note { margin: 6px 0; color: var(--text-dim, #a8b6c9); font-size: 12px; line-height: 1.45; }
+.offline-unknown-data { display: none !important; }
+.offline-image-postprocessing-paused .chuangjian-mingshen,
+.offline-image-postprocessing-paused .process-mingshen-row,
+.offline-image-postprocessing-paused .renwu-jindu-kuai:has([aria-label="命名审核进度"]),
+.offline-image-postprocessing-paused .renwu-jindu:has([aria-label="命名审核进度"]) .renwu-jindu-tou small {
+  display: none !important;
+}

@@ -1,0 +1,20 @@
+{
+  "version": "1.1.150",
+  "sourceAsarSha256": "ab1a5001856b65e979a346d094c803c41b6f3ce5560d30a2ac00ab1388afda26",
+  "files": {
+    "app-icon.ico": "aca5fd02a84a7b83d050a0ea35867cacf05660a9aef95b1684640d9d60ab87cc",
+    "assets/index-0AbgAuhh.css": "c1c06eb0cb72f7dfb02f0cfebe90c0400dc8e57ce30043880fd75184aab176e8",
+    "assets/index-D7rKhwWj.js": "66dd82d92325cfa735c46e8cf3ef484b9a60c1e8fffb43c67f1ebc6a5580a80f",
+    "assets/styles-ClVZoWHO.css": "3ca100fe413f490ae768fb1f8065a78ceb4426cfe206955493b8a83f05c53c4a",
+    "assets/styles-DpzDHr29.js": "64cc8bffe56460817ec64324eb47efc0813cd942d129f22f03be9db69b317c2b",
+    "assets/wen_an_yu_lan-BOg15TjF.png": "8f84580e85e72042579e1eafd6966800eb07b5fc6e4f3fbc44aa9c02df6a64f5",
+    "assets/zl-B3NZtS8j.js": "536a88d360ba297b9baaa44a4b3ec0a82ee4d4ad55eff18451f47efcc46d67e0",
+    "assets/zl-DhrRWmEr.css": "de26a33e22714ce6aeca4885bf511720dd5f89bcbc4be7a301d23612617575ad",
+    "index.html": "a6522bf4cb6b3156d973698f453487ebdc0f664dfd7fb9f10bc7473a657f8ad6",
+    "zl_index.html": "6d4f6db50dd5f634a9d80222e93de75541d05c977f25d3beaba101ce39032721"
+  },
+  "electronReferenceFiles": {
+    "electron-reference/preload.cjs": "9a6de3c7f61b963a952adbaafb7751fb4638089ae9b1000d0ba7b08bfc9ddc44",
+    "electron-reference/zl_preload.cjs": "96ab988d6382cad5a7a049310570375ef47761ff9dfb8b31a1a3b1abe2ad6aa5"
+  }
+}

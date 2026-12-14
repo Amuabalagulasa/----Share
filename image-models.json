@@ -1,0 +1,39 @@
+{
+  "apiBaseUrl": "https://ws-4fqajq9zxfzl4zdf.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+  "apiProtocol": "bailian",
+  "apiKey": "ark-038c2ce8-e35f-4d32-8735-54139959708d-94f46",
+  "defaultModel": "qwen-turbo",
+  "models": [
+    {
+      "id": "sunburst",
+      "label": "GPT Image 2.5 Sunburst",
+      "model": "gpt-image-2.5-sunburst",
+      "size": "task",
+      "timeoutSeconds": 300
+    },
+    {
+      "id": "qwen-turbo",
+      "label": "Qwen Image 2.1 Turbo",
+      "model": "qwen-image-2.1-turbo",
+      "size": "task",
+      "timeoutSeconds": 300,
+      "parameters": {
+        "prompt_extend": false,
+        "watermark": false
+      }
+    },
+    {
+      "id": "seedream-flash",
+      "label": "Seedream 5.0 Flash（火山方舟）",
+      "model": "doubao-seedream-5-0-flash-260915",
+      "provider": "ark",
+      "size": "task",
+      "parameters": {
+        "watermark": false,
+        "output_format": "png"
+      },
+      "timeoutSeconds": 300
+    }
+  ],
+  "arkApiKey": "ark-038c2ce8-e35f-4d32-8735-54139959708d-94f46"
+}
